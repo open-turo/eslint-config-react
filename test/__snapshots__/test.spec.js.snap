@@ -2111,7 +2111,7 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     0,
   ],
   "react/prop-types": [
-    2,
+    0,
   ],
   "react/react-in-jsx-scope": [
     0,
@@ -2123,7 +2123,7 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     2,
   ],
   "react/sort-prop-types": [
-    2,
+    0,
   ],
   "react/state-in-constructor": [
     0,

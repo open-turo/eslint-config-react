@@ -122,9 +122,10 @@ const config = function config(options = {}) {
         "react/jsx-sort-props": "error",
         // Allow emotion css prop
         "react/no-unknown-property": ["error", { ignore: ["css"] }],
+        "react/prop-types": "off",
         // We don't need default props on TS components
         "react/require-default-props": "off",
-        "react/sort-prop-types": "error",
+        "react/sort-prop-types": "off",
         // State initialization can be in the constructor or via class fields
         "react/state-in-constructor": "off",
         // This allows static properties to be placed within the class declaration
