@@ -3447,7 +3447,7 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     2,
   ],
   "unicorn/prefer-global-this": [
-    2,
+    0,
   ],
   "unicorn/prefer-includes": [
     2,
