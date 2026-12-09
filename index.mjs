@@ -118,8 +118,6 @@ const config = function config(options = {}) {
         "react/jsx-fragments": "off",
         // This allows props to be spread in JSX
         "react/jsx-props-no-spreading": "off",
-        // ensure props are alphabetical
-        "react/jsx-sort-props": "error",
         // Allow emotion css prop
         "react/no-unknown-property": ["error", { ignore: ["css"] }],
         "react/prop-types": "off",
