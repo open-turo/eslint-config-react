@@ -34,6 +34,8 @@ describe("validate config", () => {
             files: [testFileName],
           },
         ],
+        // Test the package's config alone, not merged with this repo's own eslint.config.mjs
+        overrideConfigFile: true,
       });
       const messages = await linter.lintText(code, {
         filePath: testFileName,

@@ -1541,6 +1541,9 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     {
       "allowModules": [
         "@jest/globals",
+        "@testing-library/dom",
+        "@testing-library/react",
+        "@testing-library/user-event",
         "nock",
       ],
       "ignorePrivate": true,
@@ -2337,10 +2340,10 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     2,
   ],
   "sonarjs/aws-apigateway-public-api": [
-    2,
+    0,
   ],
   "sonarjs/aws-ec2-rds-dms-public": [
-    2,
+    0,
   ],
   "sonarjs/aws-ec2-unencrypted-ebs-volume": [
     2,
@@ -2349,16 +2352,16 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     2,
   ],
   "sonarjs/aws-iam-all-privileges": [
-    2,
+    0,
   ],
   "sonarjs/aws-iam-all-resources-accessible": [
     0,
   ],
   "sonarjs/aws-iam-privilege-escalation": [
-    2,
+    0,
   ],
   "sonarjs/aws-iam-public-access": [
-    2,
+    0,
   ],
   "sonarjs/aws-opensearchservice-domain": [
     2,
@@ -2367,7 +2370,7 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     2,
   ],
   "sonarjs/aws-restricted-ip-admin-access": [
-    2,
+    0,
   ],
   "sonarjs/aws-s3-bucket-granted-access": [
     2,
@@ -3387,7 +3390,7 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     0,
   ],
   "unicorn/filename-case": [
-    2,
+    0,
   ],
   "unicorn/import-style": [
     2,
@@ -3474,7 +3477,7 @@ exports[`validate config the flat config is correct for index.mjs 1`] = `
     2,
   ],
   "unicorn/no-null": [
-    2,
+    0,
   ],
   "unicorn/no-object-as-default-parameter": [
     2,
