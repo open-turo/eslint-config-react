@@ -1,4 +1,7 @@
 import openTuroConfig from "@open-turo/eslint-config-typescript";
 
-// eslint-disable-next-line import/no-default-export
-export default openTuroConfig({ typescript: true });
+export default [
+  ...openTuroConfig({ typescript: true }),
+  // oxfmt formats this repo (`npm run format`), so ESLint no longer runs Prettier on it.
+  { rules: { "prettier/prettier": "off" } },
+];

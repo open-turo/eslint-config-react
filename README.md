@@ -30,6 +30,8 @@ import turoConfig from "@open-turo/eslint-config-react";
 export default turoConfig();
 ```
 
+This config does not format code, and does not run Prettier: format with [oxfmt](https://oxc.rs/docs/guide/usage/formatter.html) (or Prettier) on its own, and check formatting in CI with it. The rules that conflict with a formatter are off (through `@open-turo/eslint-config-typescript`, which includes `eslint-config-prettier`). Upgrading from v26? See [the v27 breaking changes](./docs/breaking-changes/v27.md).
+
 ## Development
 
 ### Pre-commit
@@ -40,6 +42,8 @@ Install [pre-commit](https://pre-commit.com/) and the commit hooks:
 pre-commit install
 pre-commit install --hook-type commit-msg
 ```
+
+This repo formats its own files with oxfmt: `npm run format` writes, and `npm run lint` checks formatting along with ESLint.
 
 ### Keeping peerDependencies up-to-date
 
